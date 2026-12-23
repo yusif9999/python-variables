@@ -50,7 +50,7 @@ Perimeter: 40 m
 Area: 96 m²
 Wire cost: 2000 TL
 Grass cost: 2880 TL
-Total cost: 4880
+Total cost: 4880 TL
 ```
 
 ## 3. Bus Trip Tracker
